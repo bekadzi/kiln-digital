@@ -1,0 +1,117 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "projects": "Projects",
+    "blog": "Blog",
+    "contact": "Contact",
+    "faq": "FAQ",
+    "cta": "Start a project"
+  },
+  "footer": {
+    "tagline": "A small studio building admin panels, dashboards and the software behind them.",
+    "rights": "All rights reserved.",
+    "sitemap": "Sitemap",
+    "company": "Company",
+    "resources": "Resources"
+  },
+  "home": {
+    "heroKicker": "Software studio",
+    "heroTitle": "We build the software\nthat runs your back office.",
+    "heroBody": "Kiln Digital designs and builds admin panels, internal tools and the dashboards teams live in every day — sharp, fast, and built to last.",
+    "heroCta": "See our work",
+    "heroCtaSecondary": "Get in touch",
+    "statsProjects": "Projects shipped",
+    "statsClients": "Clients served",
+    "statsYears": "Years in business",
+    "statsUptime": "Avg. uptime",
+    "servicesTitle": "What we do",
+    "servicesBody": "From a single dashboard to the full internal toolchain — we scope, design and ship it.",
+    "workTitle": "Selected work",
+    "workBody": "A few of the products we've designed and built end to end.",
+    "workCta": "View all projects",
+    "processTitle": "How we work",
+    "testimonialTitle": "What clients say",
+    "ctaTitle": "Have a project in mind?",
+    "ctaBody": "Tell us what you're building — we'll get back to you within a day.",
+    "ctaButton": "Start a conversation"
+  },
+  "about": {
+    "kicker": "About us",
+    "title": "A small studio,\non purpose.",
+    "body": "Kiln Digital is a five-person studio focused on one thing: internal software that people actually enjoy using. We keep teams small so every project gets senior attention from day one.",
+    "missionTitle": "Our mission",
+    "missionBody": "Most internal tools are an afterthought. We think the software your team uses all day deserves the same care as the product you sell — so we build admin panels and dashboards that are fast, clear, and genuinely pleasant to work in.",
+    "valuesTitle": "How we think about the work",
+    "teamTitle": "The team",
+    "teamBody": "Small on purpose — every project is staffed by people who'll actually be in the codebase."
+  },
+  "services": {
+    "kicker": "Services",
+    "title": "Focused on internal\nsoftware, end to end.",
+    "body": "We don't do everything — we do this well: admin panels, dashboards, and the systems behind them.",
+    "processTitle": "Our process",
+    "ctaTitle": "Not sure where to start?",
+    "ctaBody": "Send us a short brief and we'll suggest the right scope.",
+    "ctaButton": "Talk to us"
+  },
+  "projects": {
+    "kicker": "Projects",
+    "title": "Selected work",
+    "body": "A mix of admin panels, dashboards and internal tools we've designed and built.",
+    "searchPlaceholder": "Search projects…",
+    "filterAll": "All",
+    "empty": "No projects match your search.",
+    "backToProjects": "Back to projects",
+    "stackTitle": "Built with",
+    "viewProject": "View case study"
+  },
+  "blog": {
+    "kicker": "Blog",
+    "title": "Notes on building\ninternal software.",
+    "body": "Short write-ups from the studio — mostly about admin panels, dashboards and the decisions behind them.",
+    "searchPlaceholder": "Search articles…",
+    "empty": "No articles match your search.",
+    "backToBlog": "Back to blog",
+    "readMore": "Read article",
+    "loadError": "Couldn't load articles right now — please try again shortly.",
+    "page": "Page"
+  },
+  "contact": {
+    "kicker": "Contact",
+    "title": "Let's talk about\nyour project.",
+    "body": "Fill in the form and we'll reply within one business day — or find us at the address below.",
+    "formName": "Full name",
+    "formEmail": "Email",
+    "formSubject": "Subject",
+    "formMessage": "Message",
+    "formSubmit": "Send message",
+    "formSubmitting": "Sending…",
+    "formSuccess": "Thanks — your message has been sent. We'll be in touch soon.",
+    "formError": "Something went wrong. Please try again.",
+    "officeTitle": "Our office",
+    "address": "14 Rustaveli Avenue, Tbilisi, Georgia",
+    "email": "hello@kilndigital.dev",
+    "phone": "+995 32 200 1234"
+  },
+  "faq": {
+    "kicker": "FAQ",
+    "title": "Frequently asked\nquestions.",
+    "body": "Everything we get asked before a project kicks off. Don't see your question?",
+    "ctaLink": "Ask us directly"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "body": "The page you're looking for doesn't exist or has moved.",
+    "cta": "Back to home"
+  },
+  "error": {
+    "title": "Something went wrong",
+    "body": "An unexpected error occurred while loading this page.",
+    "retry": "Try again"
+  },
+  "loading": {
+    "label": "Loading…"
+  }
+}
