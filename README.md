@@ -6,13 +6,15 @@ A modern, responsive corporate website built with Next.js App Router and Tailwin
 
 ## 🔗 Live Demo
 
-https://YOUR-VERCEL-LINK.vercel.app
+https://kiln-digital.vercel.app/
 
 ## 📷 Preview
 
-![Home Preview](docs/home.png)
+![Home Preview](docs/homePage.png)
 ![Projects Preview](docs/projects.png)
-![Mobile Preview](docs/mobile.png)
+![FAQ Preview](docs/FAQ.png)
+![addProject Preview](docs/addProject.png)
+![darkMode Preview](docs/darkMode.png)
 
 ---
 
