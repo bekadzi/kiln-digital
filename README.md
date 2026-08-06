@@ -14,7 +14,6 @@ https://kiln-digital.vercel.app/
 ![Projects Preview](docs/projects.png)
 ![FAQ Preview](docs/FAQ.png)
 ![addProject Preview](docs/addProject.png)
-![darkMode Preview](docs/darkMode.png)
 
 ---
 
